@@ -5,7 +5,7 @@ module ShidoUi
     isolate_namespace ShidoUi
 
     config.before_initialize do
-      config.view_component.view_component_path = "app/components/shido_ui"
+      config.view_component.generate.path = "app/components/shido_ui"
       #config.eager_load_paths << Engine.root.join("app", "frontend", "shido_ui", "components")
       #config.autoload_paths += %W{#{Engine.root}/app/frontend/shido_ui/components}
     end
