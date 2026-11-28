@@ -5,9 +5,9 @@
       = @message.html_safe
       %button.delete{ 'aria-label': "delete", data: { action: 'click->error-message-component#close' }}
 
-    - if local?
-      .message-body
-        %p= @object.errors.messages[:base].join(", ")
+    .message-body
+      %p= @object.errors.messages[:base].join(", ")
+      - if local?
         %ul
           - @object.errors.full_messages.each do |msg|
             %li= msg
