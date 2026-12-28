@@ -6,6 +6,9 @@ require "rails/all"
 # you've limited to :test, :development, or :production.
 Bundler.require(*Rails.groups)
 
+# O Bundler só carrega as gems do Gemfile; estas vêm do gemspec e, na intranet, do Gemfile dela
+%w[importmap-rails stimulus-rails turbo-rails haml-rails pagy].each { require it }
+
 module Dummy
   class Application < Rails::Application
     config.load_defaults Rails::VERSION::STRING.to_f
