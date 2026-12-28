@@ -16,6 +16,7 @@ export default class extends Controller {
       noCalendar: true,
       allowInput: true,
       time_24hr: true,
+      minuteIncrement: 1,
       dateFormat: "H:i",
     });
   }
